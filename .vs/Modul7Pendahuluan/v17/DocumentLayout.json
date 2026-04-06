@@ -1,10 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Minggu 7 (2)\\Modul7Pendahuluan\\",
+  "WorkspaceRootPath": "C:\\Users\\putra\\source\\repos\\Modul7Pendahuluan\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|d:\\tugas kuliah\\semester 4\\kpl\\coding\\minggu 7 (2)\\modul7pendahuluan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|c:\\users\\putra\\source\\repos\\modul7pendahuluan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|c:\\users\\putra\\source\\repos\\modul7pendahuluan\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|solutionrelative:class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|c:\\users\\putra\\source\\repos\\modul7pendahuluan\\tp7_2_103082400023.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{56BFCB1A-E9ED-4E56-A9D1-8CDFD1A5CC56}|Modul7Pendahuluan.csproj|solutionrelative:tp7_2_103082400023.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,13 +30,39 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tp7_2_103082400023.json",
+              "DocumentMoniker": "C:\\Users\\putra\\Source\\Repos\\Modul7Pendahuluan\\tp7_2_103082400023.json",
+              "RelativeDocumentMoniker": "tp7_2_103082400023.json",
+              "ToolTip": "C:\\Users\\putra\\Source\\Repos\\Modul7Pendahuluan\\tp7_2_103082400023.json",
+              "RelativeToolTip": "tp7_2_103082400023.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T13:05:20.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\putra\\source\\repos\\Modul7Pendahuluan\\Class1.cs",
+              "RelativeDocumentMoniker": "Class1.cs",
+              "ToolTip": "C:\\Users\\putra\\source\\repos\\Modul7Pendahuluan\\Class1.cs",
+              "RelativeToolTip": "Class1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T12:58:35.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Minggu 7 (2)\\Modul7Pendahuluan\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\putra\\source\\repos\\Modul7Pendahuluan\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Tugas Kuliah\\Semester 4\\KPL\\Coding\\Minggu 7 (2)\\Modul7Pendahuluan\\Program.cs",
+              "ToolTip": "C:\\Users\\putra\\source\\repos\\Modul7Pendahuluan\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T11:34:01.433Z",
               "EditorCaption": ""
